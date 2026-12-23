@@ -1,1 +1,1 @@
-{"version":"2.7.9", "notes":"Fix: remove dev alert placeholder from NUI; alert UI only mounts when opened; faster locale sync on join."}
+{"version":"2.8.0", "notes":"Now works on Fivem Enhanced"}
