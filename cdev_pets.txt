@@ -1,1 +1,1 @@
-{"version":"3.7.0", "notes":"Fix some perfomance problem and new Feature: Swim for pets"}
+{"version":"3.7.2", "notes":"Fix Standalone Pug now shows in the shop. If you only owned the standalone Pug (cdev_dog_pug), it was hidden in both the pet shop and the manager shop. It now appears in both."}
